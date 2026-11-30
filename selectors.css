@@ -1,0 +1,84 @@
+/* =====================================================================
+   The Byte Café – Team stylesheet
+   Team members (Driver / Navigator):
+     1. ______________________   2. ______________________
+   Write your CSS in the sections below. Keep the comments!
+   Add a short comment above every rule explaining WHY you wrote it.
+   ===================================================================== */
+/* Universal Selector */
+* { }
+
+/* Root Selector */
+:root { }
+
+/* Element Selectors */
+body { }
+h1, h2, h3 { }
+a { }
+a:hover { }
+
+/* Header */
+.site-header { }
+.logo { }
+.logo img { }
+
+/* Navigation */
+.nav-list { }
+.nav-list li { }
+.nav-list a { }
+.nav-list a:hover { }
+
+/* Hero Section */
+.hero { }
+.tagline { }
+
+/* Buttons */
+.btn { }
+.btn-primary { }
+.btn:hover { }
+
+/* Specials Section */
+.specials { }
+.card-list { }
+.card { }
+.card img { }
+.card h3 { }
+.badge { }
+.price { }
+
+/* Menu Section */
+.menu { }
+.menu-table { }
+.menu-table caption { }
+.menu-table thead { }
+.menu-table tbody { }
+.menu-table th { }
+.menu-table td { }
+
+/* Events Section */
+.events { }
+.event-list { }
+.event-list li { }
+.feature-list { }
+.feature-list li { }
+.tag { }
+
+/* Contact Section */
+.contact { }
+.booking-form { }
+.booking-form label { }
+.booking-form input { }
+.booking-form textarea { }
+.booking-form button { }
+
+/* Footer */
+.site-footer { }
+.site-footer p { }
+
+/* Responsive Design */
+@media (max-width: 640px) {
+    .site-header { }
+    .nav-list { }
+    .card-list { }
+    .hero { }
+}
