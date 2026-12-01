@@ -6,12 +6,49 @@
 :root {
     --brown: #6b3e26;
     --brown-dark: #4a2a19;
+    --header-background: var(--brown);
     --cream: #fdf6ec;
     --gold: #f3c64e;
     --white: #ffffff;
+    --surface: var(--white);
+    --button-hover-background: var(--white);
+    --button-hover-text: var(--brown-dark);
     --dark: #333333;
     --muted: #6c6c6c;
+    --link-hover: #b5651d;
+    --hero-end: #b5651d;
+    --card-border: #e8dccd;
+    --table-row-alt: #faf1e6;
+    --table-row-hover: #f4dfc4;
+    --list-border: #d9c3aa;
+    --input-border: #c9b8a6;
+    --input-background: #fffdf8;
+    --footer-text: #f3e6d6;
+    --surface-shadow: 0 4px 12px rgb(107 62 38 / 12%);
     --radius: 10px;
+}
+
+body.dark {
+    --brown: #e4bd9b;
+    --brown-dark: #30231c;
+    --header-background: #30231c;
+    --cream: #181513;
+    --gold: #e5bd53;
+    --surface: #27221e;
+    --button-hover-background: var(--surface);
+    --button-hover-text: var(--dark);
+    --dark: #f1e9e1;
+    --muted: #c1b6ab;
+    --link-hover: #f1c48f;
+    --hero-end: #7c4c2b;
+    --card-border: #494039;
+    --table-row-alt: #302923;
+    --table-row-hover: #3b3028;
+    --list-border: #594637;
+    --input-border: #655345;
+    --input-background: #302a25;
+    --footer-text: #eadccd;
+    --surface-shadow: 0 4px 12px rgb(0 0 0 / 35%);
 }
 
 /* ---------- PART 5: Box model reset ---------- */
@@ -69,7 +106,7 @@ a:focus-visible {
 }
 
 a:hover {
-    color: #b5651d;
+    color: var(--link-hover);
 }
 
 /* ---------- PART 7 & 9: Header (flexbox + sticky) ---------- */
@@ -83,7 +120,7 @@ a:hover {
     flex-wrap: wrap;
     gap: 1rem;
     padding: 0.75rem 2rem;
-    background-color: var(--brown);
+    background-color: var(--header-background);
     box-shadow: 0 2px 8px rgb(0 0 0 / 25%);
 }
 
@@ -127,7 +164,7 @@ a:hover {
 .hero {
     text-align: center;
     padding: 5rem 1.5rem;
-    background: linear-gradient(135deg, var(--brown) 0%, #b5651d 100%);
+    background: linear-gradient(135deg, var(--header-background) 0%, var(--hero-end) 100%);
     color: #fff;
 }
 
@@ -161,8 +198,8 @@ a:hover {
 }
 
 .btn-primary:hover {
-    background-color: var(--white);
-    color: var(--brown-dark);
+    background-color: var(--button-hover-background);
+    color: var(--button-hover-text);
 }
 
 /* ---------- Main sections ---------- */
@@ -184,11 +221,11 @@ main > section {
     display: flex;
     flex-direction: column;
     padding: 1rem 1rem 1.25rem;
-    background-color: var(--white);
-    border: 1px solid #e8dccd;
+    background-color: var(--surface);
+    border: 1px solid var(--card-border);
     border-radius: var(--radius);
     position: relative;
-    box-shadow: 0 4px 12px rgb(107 62 38 / 12%);
+    box-shadow: var(--surface-shadow);
 }
 
 .card img {
@@ -232,10 +269,10 @@ main > section {
 .menu-table {
     width: 100%;
     border-collapse: collapse;
-    background-color: var(--white);
+    background-color: var(--surface);
     border-radius: var(--radius);
     overflow: hidden;
-    box-shadow: 0 4px 12px rgb(107 62 38 / 12%);
+    box-shadow: var(--surface-shadow);
 }
 
 .menu-table caption {
@@ -252,16 +289,16 @@ main > section {
 }
 
 .menu-table th {
-    background-color: var(--brown);
+    background-color: var(--header-background);
     color: var(--white);
 }
 
 .menu-table tbody tr:nth-child(even) {
-    background-color: #faf1e6;
+    background-color: var(--table-row-alt);
 }
 
 .menu-table tbody tr:hover {
-    background-color: #f4dfc4;
+    background-color: var(--table-row-hover);
 }
 
 .menu-table td:first-child {
@@ -305,7 +342,7 @@ main > section {
 }
 
 .feature-list li + li {
-    border-top: 1px dashed #d9c3aa;
+    border-top: 1px dashed var(--list-border);
     padding-top: 0.3rem;
 }
 
@@ -318,9 +355,9 @@ main > section {
     max-width: 600px;
     margin: 0 auto;
     padding: 2rem;
-    background-color: var(--white);
+    background-color: var(--surface);
     border-radius: var(--radius);
-    box-shadow: 0 4px 12px rgb(107 62 38 / 12%);
+    box-shadow: var(--surface-shadow);
 }
 
 .booking-form label {
@@ -340,12 +377,12 @@ main > section {
     width: 100%;
     padding: 0.6rem;
     font: inherit;
-    border: 1px solid #c9b8a6;
+    border: 1px solid var(--input-border);
     border-radius: 6px;
 }
 
 .booking-form input[type="email"] {
-    background-color: #fffdf8;
+    background-color: var(--input-background);
 }
 
 .booking-form input:focus,
@@ -363,7 +400,7 @@ main > section {
     text-align: center;
     padding: 2rem 1rem;
     background-color: var(--brown-dark);
-    color: #f3e6d6;
+    color: var(--footer-text);
     font-size: 0.9rem;
 }
 
